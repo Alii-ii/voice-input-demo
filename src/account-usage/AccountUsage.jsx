@@ -34,6 +34,7 @@ const styles = `
   --au-open-curve: cubic-bezier(0.009765625, 1.1181143522262573, 0.41531336307525635, 1);
   position: relative;
   width: min(var(--au-width), calc(100vw - 24px));
+  container-type: inline-size;
 }
 .au-widget[data-open='true'] {
   --au-usage-delay: 50ms;
@@ -184,15 +185,6 @@ const styles = `
   visibility: visible;
   pointer-events: auto;
   transition-delay: 0s;
-}
-@media (max-width: 767px), (pointer: coarse) and (max-width: 1279px) {
-  .au-widget[data-open='true'] .au-panel {
-    position: absolute;
-    z-index: 10;
-    inset: auto 0 calc(100% + 18px);
-    width: min(var(--au-width), calc(100vw - 24px));
-    transform: none;
-  }
 }
 .au-glass {
   box-sizing: border-box;
