@@ -185,6 +185,15 @@ const styles = `
   pointer-events: auto;
   transition-delay: 0s;
 }
+@media (max-width: 767px), (pointer: coarse) and (max-width: 1279px) {
+  .au-widget[data-open='true'] .au-panel {
+    position: fixed;
+    z-index: 10;
+    inset: auto auto 50% 50%;
+    width: min(var(--au-width), calc(100vw - 24px));
+    transform: translate(-50%, calc(-18px - 50%));
+  }
+}
 .au-glass {
   box-sizing: border-box;
   border: .5px solid rgb(17 25 37 / 15%);

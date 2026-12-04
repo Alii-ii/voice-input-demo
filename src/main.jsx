@@ -77,7 +77,7 @@ function Root() {
         <div
           className={cn(
             'flex min-w-0 shrink-0 flex-nowrap gap-1.5 overflow-x-auto border-b border-[#3a3a3c] bg-[rgba(28,28,30,0.7)] px-4 py-2.5 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden',
-            mobileStage && tab === 'inspect' && 'hidden',
+            mobileStage && ['inspect', 'account-usage'].includes(tab) && 'hidden',
           )}
         >
           {ROUTES.map((r) => (
