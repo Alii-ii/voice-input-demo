@@ -187,11 +187,11 @@ const styles = `
 }
 @media (max-width: 767px), (pointer: coarse) and (max-width: 1279px) {
   .au-widget[data-open='true'] .au-panel {
-    position: fixed;
+    position: absolute;
     z-index: 10;
-    inset: auto auto 50% 50%;
+    inset: auto 0 calc(100% + 18px);
     width: min(var(--au-width), calc(100vw - 24px));
-    transform: translate(-50%, calc(-18px - 50%));
+    transform: none;
   }
 }
 .au-glass {
